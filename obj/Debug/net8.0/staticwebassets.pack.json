@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\bakyi\\OneDrive\\Masaüstü\\NotebookAPI\\NotebookAPI\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "C:\\Users\\bakyi\\OneDrive\\Masaüstü\\NotebookAPI\\NotebookAPI\\wwwroot\\main.js",
+      "PackagePath": "staticwebassets\\main.js"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.NotebookAPI.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.NotebookAPI.props",
+      "PackagePath": "build\\NotebookAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.NotebookAPI.props",
+      "PackagePath": "buildMultiTargeting\\NotebookAPI.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.NotebookAPI.props",
+      "PackagePath": "buildTransitive\\NotebookAPI.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

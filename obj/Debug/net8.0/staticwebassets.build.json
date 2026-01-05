@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "oCKGzb7Z3SBgKzBApTmrFy1npgTQVjSNgMDVFeBog4g=",
+  "Source": "NotebookAPI",
+  "BasePath": "_content/NotebookAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "NotebookAPI\\wwwroot",
+      "Source": "NotebookAPI",
+      "ContentRoot": "C:\\Users\\bakyi\\OneDrive\\Masaüstü\\NotebookAPI\\NotebookAPI\\wwwroot\\",
+      "BasePath": "_content/NotebookAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\bakyi\\OneDrive\\Masaüstü\\NotebookAPI\\NotebookAPI\\wwwroot\\index.html",
+      "SourceId": "NotebookAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\bakyi\\OneDrive\\Masaüstü\\NotebookAPI\\NotebookAPI\\wwwroot\\",
+      "BasePath": "_content/NotebookAPI",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    },
+    {
+      "Identity": "C:\\Users\\bakyi\\OneDrive\\Masaüstü\\NotebookAPI\\NotebookAPI\\wwwroot\\main.js",
+      "SourceId": "NotebookAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\bakyi\\OneDrive\\Masaüstü\\NotebookAPI\\NotebookAPI\\wwwroot\\",
+      "BasePath": "_content/NotebookAPI",
+      "RelativePath": "main.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\main.js"
+    }
+  ]
+}

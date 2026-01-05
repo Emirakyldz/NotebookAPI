@@ -1,0 +1,6 @@
+@NotebookAPI_HostAddress = http://localhost:5121
+
+GET {{NotebookAPI_HostAddress}}/
+Accept: application/json
+
+###
